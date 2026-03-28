@@ -1,0 +1,73 @@
+﻿cmd.exe : E:\WorkSpace\Ecomme
+rce\src\main\java\com\grocery
+\db\DatabaseInitializer.java:
+109: error: unmappable 
+character (0x9D) for 
+encoding windows-1252
+At line:1 char:1
++ cmd.exe /c "javac -cp 
+lib\* -d bin @sources.txt" 
+2>&1 | Out-File -Enc ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo           
+   : NotSpecified: (E:\Work  
+  Space\Ec...ng windows-12   
+ 52:String) [], RemoteExc    
+eption
+    + FullyQualifiedErrorId  
+   : NativeCommandError
+ 
+            
+System.err.println("Γ?î 
+Database schema 
+initialization failed: " + 
+e.getMessage());
+                             
+    ^
+E:\WorkSpace\Ecommerce\src\ma
+in\java\com\grocery\main\Appl
+ication.java:29: error: 
+unmappable character (0x9D) 
+for encoding windows-1252
+            
+System.err.println("Γ?î 
+Failed to initialize FlatLaf 
+theme.");
+                             
+    ^
+E:\WorkSpace\Ecommerce\src\ma
+in\java\com\grocery\ui\Naviga
+tionManager.java:59: error: 
+unmappable character (0x9D) 
+for encoding windows-1252
+            
+System.err.println("Γ?î 
+Panel not registered: " + 
+name);
+                             
+    ^
+E:\WorkSpace\Ecommerce\src\ma
+in\java\com\grocery\util\DBCo
+nnection.java:32: error: 
+unmappable character (0x9D) 
+for encoding windows-1252
+                
+System.err.println("Γ?î 
+Database Connection Failed: 
+" + e.getMessage());
+                             
+        ^
+E:\WorkSpace\Ecommerce\src\ma
+in\java\com\grocery\util\DBCo
+nnection.java:49: error: 
+unmappable character (0x9D) 
+for encoding windows-1252
+                
+System.err.println("Γ?î 
+Failed to close the database 
+connection: " + 
+e.getMessage());
+                             
+        ^
+5 errors
