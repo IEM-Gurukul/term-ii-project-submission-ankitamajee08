@@ -1,0 +1,16 @@
+E:\WorkSpace\Ecommerce\src\main\java\com\grocery\db\DatabaseInitializer.java:109: error: unmappable character (0x9D) for encoding windows-1252
+            System.err.println("â?Œ Database schema initialization failed: " + e.getMessage());
+                                 ^
+E:\WorkSpace\Ecommerce\src\main\java\com\grocery\main\Application.java:29: error: unmappable character (0x9D) for encoding windows-1252
+            System.err.println("â?Œ Failed to initialize FlatLaf theme.");
+                                 ^
+E:\WorkSpace\Ecommerce\src\main\java\com\grocery\ui\NavigationManager.java:59: error: unmappable character (0x9D) for encoding windows-1252
+            System.err.println("â?Œ Panel not registered: " + name);
+                                 ^
+E:\WorkSpace\Ecommerce\src\main\java\com\grocery\util\DBConnection.java:32: error: unmappable character (0x9D) for encoding windows-1252
+                System.err.println("â?Œ Database Connection Failed: " + e.getMessage());
+                                     ^
+E:\WorkSpace\Ecommerce\src\main\java\com\grocery\util\DBConnection.java:49: error: unmappable character (0x9D) for encoding windows-1252
+                System.err.println("â?Œ Failed to close the database connection: " + e.getMessage());
+                                     ^
+5 errors

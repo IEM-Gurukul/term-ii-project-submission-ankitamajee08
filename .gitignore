@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Compiled class file
 *.class
 
@@ -22,3 +23,39 @@
 # virtual machine crash logs, see http://www.java.com/en/download/help/error_hotspot.xml
 hs_err_pid*
 replay_pid*
+=======
+# Compiled Java classes
+bin/
+*.class
+
+# Database files
+*.db
+*.db-journal
+
+# Logs
+*.log
+test_err.txt
+
+# IDE - IntelliJ IDEA
+.idea/
+*.iml
+out/
+gen/
+
+# IDE - Visual Studio Code
+.vscode/
+
+# IDE - Eclipse
+.classpath
+.project
+.settings/
+
+# OS generated files
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Temporary scripts
+test.bat
+sources.txt
+>>>>>>> master
